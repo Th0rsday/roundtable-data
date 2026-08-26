@@ -1,0 +1,127 @@
+{
+ "generatedAt": "2026-12-26T12:51:08+00:00",
+ "bridges": [
+  {
+   "key": "tarnished",
+   "name": "Tarnished",
+   "label": "0xDdFc",
+   "cash": 2345.66,
+   "mtm": 111.86,
+   "total": 2457.52,
+   "botMtm": 210.87,
+   "venueMtm": 111.86,
+   "dayDelta": -2.87,
+   "openCount": 9,
+   "equity30d": [
+    1876.08,
+    1991.72,
+    2131.78,
+    2151.83,
+    2217.75,
+    2290.14,
+    2289.81,
+    2110.9,
+    2164.73,
+    2522.49,
+    2540.11,
+    2561.05,
+    2547.6,
+    2760.13,
+    2737.75,
+    2664.74,
+    2602.42,
+    2488.91,
+    2322.51,
+    2296.4,
+    2296.34,
+    2382.17,
+    2289.27,
+    1955.72,
+    2430.99,
+    2404.9,
+    2425.48,
+    2436.02,
+    2459.25,
+    2457.52
+   ],
+   "paused": false
+  },
+  {
+   "key": "thorsday",
+   "name": "Th0rsday",
+   "label": "0x17d7",
+   "cash": 108.95,
+   "mtm": 26.13,
+   "total": 135.08,
+   "botMtm": 0.0,
+   "venueMtm": 26.13,
+   "dayDelta": 1.33,
+   "openCount": 0,
+   "equity30d": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    106.79,
+    118.77,
+    127.45,
+    145.47,
+    142.62,
+    135.07,
+    141.57,
+    132.84,
+    132.19,
+    136.5,
+    133.86,
+    135.08
+   ],
+   "paused": true
+  }
+ ],
+ "health": [
+  {
+   "label": "Killswitches",
+   "status": "ok",
+   "detail": "no trips in 36h"
+  },
+  {
+   "label": "Parked lanes",
+   "status": "ok",
+   "detail": "90 flagged off: L_5e6e, L_5e6ecs, L_9d16, L_ariel, L_csbbb, L_dia10, L_dia28, L_dia5, L_e922, L_froh, L_harrisonc, L_hita, L_ic4, L_ic4cfb, L_ic4nba, L_ic4nhl, L_ic4ufc, L_jguitar, L_jumpcfb, L_jumper, L_kch, L_kchx, L_ldegen, L_pleas, L_royale, L_royale_ip, L_rusik, L_soicy, L_trotz, L_vilkaz, L_wally, P_e922, P_harrisonc, P_ic4, P_soicy, P_vilkaz, P_wally, S_wally, aa08, alecss, b25, b25s, b8c8, betdge, c63amg, chacha, crinkledaces, cyber, danngl, diigg, drunk, drunk6k, e922, ethanaz, f_csbbb, f_e922, f_gool, f_harrisonc, f_ic4, f_iceington, f_soicy, f_takeor, f_tkd44, f_vilkaz, f_wally, ic4, ic4ml, kosh, lpcap, mmesh, mythos, nflimag, paa08, pvoid, rollo, royale, rusik, snp02, snp19, soicy, stav, stavmk, stony, talvez, tkd44, tkd44s, v760, valibb, vilkaz, yesm"
+  },
+  {
+   "label": "Watchdog",
+   "status": "ok",
+   "detail": "watchdog ok @ 12:49:47Z"
+  },
+  {
+   "label": "Daemons",
+   "status": "ok",
+   "detail": "9 / 9 up"
+  },
+  {
+   "label": "Route",
+   "status": "ok",
+   "detail": "Mac \u00b7 VPN SE"
+  },
+  {
+   "label": "Stale lots (killed workers)",
+   "status": "warn",
+   "detail": "4 resolved, unbooked: rollo Will AS Nancy-Lorraine win o $33; rollo Will West Ham United FC win  $5; mythos LoL: G2 Esports vs Karmine C $60; cyber Dota 2: Two Move vs Inner Ci $60"
+  }
+ ]
+}
